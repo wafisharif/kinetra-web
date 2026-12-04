@@ -90,17 +90,17 @@
   <div class="legal-main">
     <a href="../" class="legal-back">&larr; Back to Kinetra</a>
     <h1>Privacy Policy</h1>
-    <div class="legal-meta">Last updated: November 2026</div>
+    <div class="legal-meta">Last updated: December 2026</div>
 
     <div class="legal-callout">
       In one paragraph: Kinetra collects the minimum data needed to compute and show
       you a movement score, keeps almost everything on your own device, and runs no
-      ads and no third-party analytics or tracking of any kind. The app itself has no
-      account system. The one thing that leaves your device by default is a video clip
+      ads and no third-party analytics or tracking of any kind. You don't need an account
+      to use the app. The one thing that leaves your device by default is a video clip
       that is sent to Kinetra's own analysis server for processing, deleted immediately after.
       The one <em>optional</em> thing that can leave your device is a small set of
-      numbers sent to a third-party AI service, which only occurs if you tap "Ask AI" yourself.
-      A separate, optional web dashboard does have its own sign-in accounts. See Section 4.
+      numbers sent to a third-party AI service, which only happens after you give permission in the app.
+      An optional account, used only for the web dashboard, can be created on the website or in the app. See Section 4.
     </div>
 
     <ul class="legal-toc">
@@ -132,23 +132,25 @@
       <li>Session results: numeric scores, letter grades, movement type, timestamp, which side (left/right) was recorded, and (if you're using Team Screening) the name typed in for that check.</li>
       <li>Your personalized calibration ranges, if set, separately for each side.</li>
       <li>Quick Test results (Finger Tapping, 4-Meter Walk, and Dual-Task Walk): tap counts and timing, walk times, calculated speed, and the comparison values shown against your own previous attempts.</li>
+      <li>Hand Check results: the measurements from each hand recording (for example tap or cycle counts, rates, amplitudes, and tremor frequency), which hand was recorded, and when.</li>
       <li>Your reminder time preference and Consistency Streak / badge progress.</li>
       <li>A record of whether you've seen onboarding and the current "What's New" screen.</li>
     </ul>
-    <p>Nothing is backed up automatically. The app itself has no account system, so if you delete the app or clear its data, this information is gone and Kinetra cannot recover it for you.</p>
+    <p>Kinetra itself doesn't copy this anywhere (your phone's own device backups may include it, like any app's data). Unless you've turned on Web Dashboard Sync (Section 4), deleting the app or clearing its data removes this information, and Kinetra cannot recover it for you.</p>
 
     <h2 id="checkins">3. Daily Check-Ins &amp; Insights</h2>
     <p>Kinetra's optional Daily Check-In lets you log a general feeling rating (1&ndash;5) and any sore areas, without recording a video. This is stored only in the app's local storage on your device, exactly like the session results above. It is never uploaded, transmitted to Kinetra's server, or sent to any third party.</p>
     <p>The Insights screen compares your Daily Check-Ins against your recorded session scores (streaks, soreness-vs-score correlation, left/right asymmetry) entirely on your device. Nothing about this computation leaves your phone.</p>
 
     <h2 id="dashboard-accounts">4. Web dashboard accounts</h2>
-    <p>The browser dashboard at kinetraapp.com/dashboard is separate from the mobile app and is the one part of Kinetra with an account system. Creating an account there means giving a name, an email address, and a password, all sent to Kinetra's server over HTTPS. Your password is hashed before it's ever stored, so Kinetra itself cannot see or recover your plain password.</p>
-    <p>By default, your dashboard account and the app's on-device data are not connected; the app has no account system of its own, and everything it records stays on your device (see above). If you turn on Web Dashboard Sync from the app's Settings screen and sign in there with the same dashboard account, the app sends a copy of your sessions, check-ins, and calibration to Kinetra's server so the dashboard can show them. Turning that off, or never turning it on, means nothing ever leaves your device this way.</p>
-    <p>You can have your dashboard account and its data deleted at any time by emailing the contact below.</p>
+    <p>Accounts are optional and exist only for the web dashboard at kinetraapp.com/dashboard. You can create one on the website or in the app (Settings &rarr; Web Dashboard Sync). Creating an account means giving a name, an email address, and a password, all sent to Kinetra's server over HTTPS. Your password is hashed before it's ever stored, so Kinetra itself cannot see or recover your plain password.</p>
+    <p>Signing in from the app's Settings screen turns on Web Dashboard Sync: the app sends a copy of your sessions, check-ins, and calibration to Kinetra's server so the dashboard can show them. Signing out stops syncing. If you never sign in from the app, none of this leaves your device.</p>
+    <p>Your account and synced data are kept until you delete them. To delete your account, open the app and go to Settings &rarr; Web Dashboard Sync &rarr; Delete Account. This permanently deletes your account and everything synced to it from Kinetra's server; data saved only on your phone is not affected. You can also email the contact below to have your account deleted.</p>
 
-    <h2 id="aicoach">5. AI Coach (optional, off unless configured)</h2>
-    <p>If enabled, tapping "Ask AI for a Personal Note" sends the following to a third-party AI service: the task name, your most recent numeric score, letter grade, and confidence grade; which side you recorded; whether you've calibrated; and up to your last several numeric scores for that same task, for trend context.</p>
-    <p>It never sends: video, raw pose/joint position data, or any personal identifier beyond a task label you may have typed in yourself. This request goes through Kinetra's own server, which holds the access key the AI service needs, so your phone never does. This feature is opt-in per use, and if it hasn't been set up yet, tapping the button just tells you so and sends nothing anywhere.</p>
+    <h2 id="aicoach">5. AI Coach (optional)</h2>
+    <p>The first time you tap "Ask AI About My Latest Result," the app asks your permission before sending anything. If you allow it, each tap sends the following to a third-party AI service: the task name, your most recent numeric score, letter grade, and confidence grade; which side you recorded; whether you've calibrated; and up to your last several numeric scores for that same task, for trend context.</p>
+    <p>It never sends: video, raw pose/joint position data, or any personal identifier beyond a task label you may have typed in yourself. This request goes through Kinetra's own server, which holds the access key the AI service needs, so your phone never does. You can withdraw permission anytime with "Stop sharing scores with the AI service" on the AI Coach screen. If you never allow it, nothing is ever sent.</p>
+    <p>The service providers that handle your data on Kinetra's behalf (the host that runs Kinetra's server and the AI service) process it only to provide these features, under terms that do not permit them to use it for advertising or to sell it, and Kinetra will only work with providers that protect your data at least as well as this policy does.</p>
 
     <h2 id="limits">6. Known accuracy limitations</h2>
     <p>Because this affects what "your data" actually represents: a single 2D camera cannot fully resolve depth, so movement directly toward or away from the camera is measured less reliably than side-to-side movement. Poor lighting, loose clothing, or a joint leaving the frame all reduce tracking accuracy. Kinetra has not been independently validated against a clinical, marker-based motion-capture system.</p>
@@ -160,7 +162,7 @@
     <p>Kinetra contains no advertising SDK, no third-party analytics enabled by default, and does not sell or share data with data brokers. An optional, off-by-default crash-reporting integration exists in the app for diagnosing bugs; it ships disabled and reports only error details, never movement data, video, or personal information.</p>
 
     <h2 id="choices">9. Your choices</h2>
-    <p>You can clear all locally stored data by deleting the app, or using the in-app calibration reset and "Clear Check-In History" controls. The app itself has no "export my data" or "delete my account" flow beyond that, since it has no accounts. For the web dashboard account described in Section 4, email the contact below to have it deleted.</p>
+    <p>You can clear all locally stored data by deleting the app, or using the in-app calibration reset and "Clear Check-In History" controls. If you have an account (Section 4), delete it in the app under Settings &rarr; Web Dashboard Sync &rarr; Delete Account, or email the contact below. You can stop AI Coach sharing at any time on the AI Coach screen.</p>
 
     <h2 id="contact">10. Contact</h2>
     <p>Questions about this policy, or a request regarding your data: <a class="inline-link" href="mailto:wafi@kinetraapp.com">wafi@kinetraapp.com</a></p>
