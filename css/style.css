@@ -1836,3 +1836,197 @@ html.js-reveal .reveal.is-visible {
 html:not(.is-signed-in) [data-auth="in"] {
   display: none !important;
 }
+
+/* ==========================================================================
+   Manifesto page
+   A single long-read column: tracked eyebrow, oversized serif headline,
+   one readable measure, a drop cap, and short standalone "beat" lines
+   that carry the argument forward.
+   ========================================================================== */
+.manifesto-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--brand), var(--brand-strong));
+  z-index: 60;
+  pointer-events: none;
+}
+
+.manifesto-hero {
+  padding-top: clamp(88px, 13vw, 168px);
+  padding-bottom: clamp(56px, 7vw, 96px);
+}
+
+.manifesto-hero .eyebrow {
+  letter-spacing: 0.18em;
+  margin-bottom: 28px;
+}
+
+.manifesto-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(46px, 8vw, 104px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink-strong);
+  max-width: 1000px;
+  margin: 0;
+}
+
+.manifesto-rule {
+  height: 1px;
+  border: 0;
+  margin: 0;
+  background: var(--line-soft);
+}
+
+.manifesto-body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(56px, 7vw, 88px) var(--section-inline) 56px;
+  box-sizing: content-box;
+}
+
+.manifesto-body p,
+.manifesto-principles li {
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--ink-body);
+  margin: 0;
+}
+
+.manifesto-body p + p,
+.manifesto-body p + .manifesto-principles,
+.manifesto-principles + p {
+  margin-top: 1.4em;
+}
+
+/* Drop cap on the opening paragraph */
+.manifesto-lead::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 68px;
+  line-height: 0.9;
+  margin: 6px 12px 0 0;
+  color: var(--brand);
+}
+
+/* Short standalone lines that carry the argument */
+.manifesto-body .manifesto-beat {
+  color: var(--ink-strong);
+  font-weight: 500;
+}
+
+.manifesto-cite a {
+  color: var(--brand);
+  font-size: 12px;
+  margin-left: 2px;
+  text-decoration: none;
+}
+
+.manifesto-principles {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: 1px solid var(--line-strong);
+}
+
+.manifesto-principles li {
+  padding-left: 24px;
+}
+
+.manifesto-principles li + li {
+  margin-top: 1em;
+}
+
+.manifesto-principles strong {
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.manifesto-body .manifesto-sign {
+  margin-top: 48px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--ink-muted);
+}
+
+.manifesto-rule--end {
+  margin-top: 56px;
+}
+
+.manifesto-cta {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.manifesto-body .manifesto-cta p {
+  font-size: 16px;
+  color: var(--ink-muted);
+}
+
+.manifesto-cta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+
+.manifesto-link {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3.2vw, 36px);
+  color: var(--ink-strong);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.manifesto-link span {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.manifesto-link:hover {
+  color: var(--brand);
+}
+
+.manifesto-link:hover span {
+  transform: translateX(4px);
+}
+
+.manifesto-link--quiet {
+  color: var(--ink-muted);
+}
+
+.manifesto-body .manifesto-source {
+  margin-top: 64px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+
+@media (max-width: 720px) {
+  .manifesto-body p,
+  .manifesto-principles li {
+    font-size: 17.5px;
+  }
+
+  .manifesto-lead::first-letter {
+    font-size: 56px;
+  }
+
+  .manifesto-principles li {
+    padding-left: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .manifesto-progress {
+    display: none;
+  }
+}
