@@ -60,6 +60,7 @@
           <a href="../security/">Security</a>
         </div>
       </div>
+      <a href="../app/">Web App</a>
       <a href="../dashboard/">Dashboard</a>
       <div class="nav-mobile-extra">
         <a class="btn btn-secondary nav-signin" data-auth="out" href="../dashboard/">Sign in</a>
@@ -126,9 +127,11 @@
       <li>The video is never viewed by a human, never used to train any model, and never shared with, sold to, or disclosed to any third party.</li>
       <li>No video is stored anywhere long-term.</li>
     </ul>
+    <p>Before you record, the live framing check ("centered," "fully in frame," "only one person") looks at still frames from your camera using a pose model that runs on your own device, in the app or in your browser. Those frames are never uploaded or saved. To run it, the app downloads Google's open-source MediaPipe model files from public servers (jsDelivr and Google); like any download, those servers see a normal web request, but no camera images are sent to them.</p>
+    <p>The web app at kinetraapp.com/app works the same way: it uses your browser's camera permission, records only when you press Record, and uploads the clip for analysis exactly as described above.</p>
 
     <h2 id="device">2. What's stored on your device</h2>
-    <p>The following is saved only in the app's local storage on your own phone:</p>
+    <p>The following is saved only in the app's local storage on your own phone (or, if you use the web app, in your browser's local storage on that computer or phone):</p>
     <ul>
       <li>Session results: numeric scores, letter grades, movement type, timestamp, which side (left/right) was recorded, and (if you're using Team Screening) the name typed in for that check.</li>
       <li>Your personalized calibration ranges, if set, separately for each side.</li>
@@ -137,7 +140,7 @@
       <li>Your reminder time preference and Consistency Streak / badge progress.</li>
       <li>A record of whether you've seen onboarding and the current "What's New" screen.</li>
     </ul>
-    <p>Kinetra itself doesn't copy this anywhere (your phone's own device backups may include it, like any app's data). Unless you've turned on Web Dashboard Sync (Section 4), deleting the app or clearing its data removes this information, and Kinetra cannot recover it for you.</p>
+    <p>Kinetra itself doesn't copy this anywhere (your phone's own device backups may include it, like any app's data). Unless you've turned on Web Dashboard Sync (Section 4), deleting the app or clearing its data removes this information, and Kinetra cannot recover it for you. In the web app, clearing your browser's site data for kinetraapp.com does the same.</p>
 
     <h2 id="checkins">3. Daily Check-Ins &amp; Insights</h2>
     <p>Kinetra's optional Daily Check-In lets you log a general feeling rating (1&ndash;5) and any sore areas, without recording a video. This is stored only in the app's local storage on your device, exactly like the session results above. It is never uploaded, transmitted to Kinetra's server, or sent to any third party.</p>
