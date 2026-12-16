@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kinetra: Movement Tracker</title>
   <meta name="description"
-    content="Kinetra turns a phone camera into a movement-analysis lab, plus no-camera tools like a 2-Minute Reset and daily check-ins -- for athletes, rehab, or anyone who's just curious how they move. Currently in private iOS beta." />
+    content="Kinetra uses your phone camera to measure how you move: reps, smoothness, and left/right symmetry, tracked over time. Made for rehab, older adults, athletes, and coaches. Try it in your browser at kinetraapp.com/app." />
 
   <link rel="canonical" href="https://kinetraapp.com/" />
   <meta property="og:type" content="website" />
@@ -58,8 +58,8 @@
   <!-- Announcement banner -->
   <div class="banner">
     <strong>Kinetra&nbsp;Beta</strong>
-    <span>Now running as an ad hoc build on physical iOS hardware.</span>
-    <a href="#status">See project status →</a>
+    <span>The web app is live. You can try Kinetra in your browser today.</span>
+    <a href="/app">Open the web app →</a>
   </div>
 
   <!-- Nav -->
@@ -145,8 +145,8 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <h1>Track movement.<br />Understand your <em class="accent" id="heroCycle">recovery</em>.</h1>
-          <p class="lede">Kinetra turns any phone camera into a pose-tracking lab. It counts reps, scores smoothness
-            and symmetry, and fuses that with how you feel. The process doesn't require any wearables at all.</p>
+          <p class="lede">Record a short movement with your phone and Kinetra counts the reps, scores how smooth and even
+            they were, and lines that up with how you said you felt that day. All you need is the camera.</p>
           <div class="hero-cta-row">
             <a class="btn btn-primary" href="#status">Join the iOS beta</a>
             <a class="btn btn-secondary" href="/app/">Use it in your browser</a>
@@ -162,13 +162,13 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
               <path d="M20 6L9 17l-5-5" />
             </svg>
-            Video is analyzed and discarded. Nothing is uploaded to train a model.
+            Your video is deleted from our server as soon as it's analyzed, and it's never used to train a model.
           </div>
 
           <div class="hero-signup" id="heroSignup">
             <div class="hero-signup-head">
               <strong>Try Kinetra free</strong>
-              <span>No credit card and takes 10 seconds.</span>
+              <span>Free, and sign-up takes about 10 seconds.</span>
             </div>
             <form id="hs-form" class="hero-signup-form">
               <input id="hs-name" type="text" autocomplete="name" placeholder="Your name" aria-label="Name" required />
@@ -226,8 +226,8 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Built in the Open</span>
-          <h2>Verification instead of testimonials.</h2>
-          <p>There is no user base yet to cite as a testimonial. The following is independently verifiable instead.</p>
+          <h2>Check our work yourself.</h2>
+          <p>Kinetra hasn't launched publicly yet, so there are no reviews to show. Here's what you can look at for yourself in the meantime.</p>
         </div>
         <div class="proof-grid">
           <div class="product-card reveal">
@@ -250,7 +250,7 @@
           <div class="product-card reveal">
             <span class="tag">Stated limitations</span>
             <h3>The app states its own limitations</h3>
-            <p>Every build includes a Transparency page that states what is measured and where a single camera falls short. The following is quoted directly from that page:</p>
+            <p>Every build has a Transparency page that spells out what Kinetra measures and where one camera falls short. Here's a line from it:</p>
             <blockquote class="proof-quote">
               &ldquo;A single 2D camera cannot fully resolve depth, so movement directly toward or away from the camera is measured less reliably than side-to-side movement.&rdquo;
               <cite>&mdash; Kinetra app, Transparency page</cite>
@@ -265,24 +265,24 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Why Kinetra</span>
-          <h2>Beyond what a typical fitness app measures.</h2>
-          <p>A rep counter records what you did. Kinetra measures how well you did it, and whether that is changing over time.</p>
+          <h2>It looks at how each rep went.</h2>
+          <p>Most fitness apps count your reps. Kinetra also scores how well each one went and keeps track of how that changes over time.</p>
         </div>
         <div class="feature-list">
           <div class="feature-item reveal">
             <div class="num">01</div>
             <h3>Camera-only pose tracking</h3>
-            <p>MediaPipe-based pose estimation runs on a standard video recording. No wearables or specialized hardware are required.</p>
+            <p>Pose tracking, built on Google's MediaPipe, runs on an ordinary phone video. You don't need a wearable or any special equipment.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">02</div>
             <h3>Per-limb calibration</h3>
-            <p>A one-time calibration flow records your own observed range of motion for each arm, and rep-detection thresholds are derived from that instead of a generic default.</p>
+            <p>A quick calibration records how far each of your arms actually moves, and Kinetra sets its rep thresholds from those numbers.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">03</div>
             <h3>Non-diagnostic coaching</h3>
-            <p>An optional AI coaching layer reads your scores and trends and states plainly that it is not a medical diagnosis.</p>
+            <p>If you turn it on, an AI coach reads your scores and trends and writes you a short note. It tells you up front that it isn't a medical diagnosis.</p>
           </div>
         </div>
       </div>
@@ -294,7 +294,7 @@
         <div class="section-head reveal">
           <span class="eyebrow">Task Coverage</span>
           <h2>One camera, six movement tests.</h2>
-          <p>Every mode uses the same pose pipeline, and is tuned to the joints and rep pattern that matter for that task.</p>
+          <p>All six use the same pose tracking, and each one is tuned to the joints and rep pattern that matter for that test.</p>
         </div>
 
         <div class="task-tabs" id="taskTabs" role="tablist">
@@ -342,13 +342,13 @@
           <div class="product-card reveal">
             <span class="tag">Mobile</span>
             <h3>Kinetra App</h3>
-            <p>The Expo / React Native client: guided recording, calibration, a Daily Check-In log, Trend and Insight
-              screens, and a Team Screening mode for coaches running batches of athletes.</p>
+            <p>The iPhone app, also available in your browser. It walks you through each recording and includes calibration,
+              a daily check-in, trend and insight screens, and a Team Screening mode for coaches.</p>
           </div>
           <div class="product-card reveal">
             <span class="tag">Backend</span>
             <h3>Analysis Engine</h3>
-            <p>A Flask and MediaPipe service that converts a video into joint angles, rep counts, and per-task scores. It is deployed on Render, with an optional AI coaching feature that runs server-side.</p>
+            <p>A Flask and MediaPipe server that turns a video into joint angles, rep counts, and a score for each task. It also runs the optional AI coach.</p>
           </div>
         </div>
         <div class="badge-row reveal">
@@ -374,8 +374,8 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Capabilities</span>
-          <h2>Additional capabilities.</h2>
-          <p>Each of the following exists, because a single score does not capture the full picture.</p>
+          <h2>A few more things it does.</h2>
+          <p>One score only tells you so much, so Kinetra comes with these too.</p>
         </div>
         <div class="capability-grid">
           <div class="product-card reveal">
@@ -396,12 +396,12 @@
           <div class="product-card reveal">
             <span class="tag">Motivation</span>
             <h3>Streaks &amp; Badges</h3>
-            <p>Earned by showing up and testing fully. A three-day streak counts the same, regardless of the score.</p>
+            <p>Streaks and badges reward showing up and finishing your tests. Your scores don't affect them.</p>
           </div>
           <div class="product-card reveal">
             <span class="tag">Accounts</span>
             <h3>Web Dashboard</h3>
-            <p>An account that can be signed in to from any browser. Signing in to the same account from inside the app (Settings &rarr; Web Dashboard Sync) displays your session history here.</p>
+            <p>Sign in from any browser to see your history. To bring your phone sessions over, sign in to the same account in the app under Settings &rarr; Web Dashboard Sync.</p>
             <a class="btn btn-secondary" href="/dashboard/" style="margin-top:16px;">Sign in</a>
           </div>
         </div>
@@ -420,7 +420,7 @@
             <div>
               <span class="micro-label">CALIBRATION</span>
               <h3>Kinetra Calibration</h3>
-              <p>Most rep counters assume that everyone's full range of motion looks the same. Kinetra records your own observed angle range for each arm during a short calibration pass, then derives rep-detection thresholds from that, so a smaller natural range is not scored as a failed rep.</p>
+              <p>Most rep counters assume everyone has the same range of motion. Kinetra measures yours for each arm in a short calibration and sets its thresholds from there, so if your shoulder only goes so far right now, a full effort still counts as a rep.</p>
               <a class="btn btn-secondary" href="#status">See it in the beta</a>
             </div>
             <ul class="step-list">
@@ -442,15 +442,14 @@
               <li>
                 <div class="step-k">04</div>
                 <div class="step-t">Recalibrate any time</div>
-                <div class="step-d">Range of motion changes during recovery, and your baseline can change with it.</div>
+                <div class="step-d">Your range changes as you recover, so you can redo your baseline whenever you want.</div>
               </li>
             </ul>
           </div>
           <div class="subfeature-row">
             <div class="subfeature">
               <h4>Per-side persistence</h4>
-              <p>Left and right calibration values are stored and applied independently, so one side's data can never
-                override the other's.</p>
+              <p>Left and right are calibrated and saved separately, so one side's numbers never overwrite the other's.</p>
             </div>
             <div class="subfeature">
               <h4>Six task profiles</h4>
@@ -459,7 +458,7 @@
             </div>
             <div class="subfeature">
               <h4>Recalibrate anytime</h4>
-              <p>A reset in Settings, since recovery changes over time and the baseline needs to be able to change with it.</p>
+              <p>There's a reset in Settings for whenever your range has changed.</p>
             </div>
           </div>
         </div>
@@ -471,25 +470,25 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">No Camera Needed</span>
-          <h2>A two-minute option that requires no recording.</h2>
-          <p>Not every session requires a recording or a score. The 2-Minute Reset is a guided stretch break designed for anyone, with no camera or analysis and nothing saved.</p>
+          <h2>For days you don't feel like recording.</h2>
+          <p>The 2-Minute Reset is a guided stretch break for anyone who's been sitting too long.</p>
         </div>
 
         <div class="task-panel reset-panel reveal">
           <div class="task-panel-copy">
             <span class="micro-label">2-MINUTE RESET</span>
-            <h3>Five guided movements, no equipment required, no score recorded.</h3>
+            <h3>Five simple movements you can do anywhere.</h3>
             <p>Neck roll, shoulder rolls, a standing side stretch, a forward fold, and a slow breathing exercise: in for a count of four, out for a count of six.</p>
             <ul>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
                   <path d="M20 6L9 17l-5-5" />
-                </svg>Nothing recorded, nothing uploaded</li>
+                </svg>The camera stays off and nothing gets saved</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
                   <path d="M20 6L9 17l-5-5" />
-                </svg>No score, and no effect on your streak</li>
+                </svg>It won't change your scores or your streak</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
                   <path d="M20 6L9 17l-5-5" />
-                </svg>Accessible with one tap from the home screen at any time</li>
+                </svg>It's one tap from the home screen</li>
             </ul>
             <a class="btn btn-secondary" href="#status" style="margin-top:24px;">Try it in the beta</a>
           </div>
@@ -509,23 +508,23 @@
         <div>
           <div class="section-head reveal" style="margin-bottom: 34px;">
             <span class="eyebrow">Daily Insights</span>
-            <h2>Combining how you feel with what the camera measures.</h2>
-            <p>A 30-second, no-camera check-in feeds a rule-based engine that waits for sufficient evidence before surfacing a pattern.</p>
+            <h2>How you feel, next to what the camera sees.</h2>
+            <p>A 30-second check-in logs how you're feeling. Kinetra compares that with your recorded scores and only points out a pattern once there's enough data to back it up.</p>
           </div>
           <div class="insight-blocks">
             <div class="insight-block reveal">
               <h4>Daily Check-In</h4>
-              <p>A local, no-network log: an overall feeling rating, multi-select soreness by body region, and an
-                optional note. It takes under 30 seconds and can be completed on days with no recording.</p>
+              <p>Rate how you feel, tap any spots that are sore, and add a note if you want. It stays on your phone,
+                takes under 30 seconds, and works on days you don't record anything.</p>
             </div>
             <div class="insight-block reveal">
               <h4>Insight Engine</h4>
-              <p>Cross-references check-ins against recorded scores: a streak counter, a soreness-to-score correlation
-                per task, and a left/right asymmetry detector.</p>
+              <p>Compares your check-ins with your scores. It tracks your streak, notices when soreness lines up with
+                lower scores on a task, and flags when one side is consistently ahead of the other.</p>
             </div>
             <div class="insight-block reveal">
-              <h4>Evidence over engagement</h4>
-              <p>A correlation surfaces only once there are at least two comparable sore and clear sessions within a 36-hour window, separated by enough of a gap to be meaningful. Otherwise, nothing is shown.</p>
+              <h4>Only real patterns</h4>
+              <p>A pattern shows up only after at least two sore days and two good days with recordings close by, and only when the difference between them is big enough to matter. Until then, the screen stays quiet.</p>
             </div>
           </div>
         </div>
@@ -567,38 +566,38 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Who it's for</span>
-          <h2>Built for anyone who wants a number instead of a guess.</h2>
+          <h2>Built for anyone who wants to keep track of how they move.</h2>
         </div>
         <div class="feature-list cols-6">
           <div class="feature-item reveal">
             <div class="num">01</div>
             <h3>Just curious</h3>
-            <p>No specific reason beyond wanting to know. A 30-second check-in or the 2-Minute Reset requires no camera and can be a starting point before trying the recorded tasks.</p>
+            <p>You just want to see how you move. Start with a 30-second check-in or the 2-Minute Reset, then try a recorded test when you're ready.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">02</div>
             <h3>Posture &amp; desk life</h3>
-            <p>Stiff shoulders and a sore neck from a full day at a screen. A quick posture check or a 2-Minute Reset between meetings is an alternative to another coffee break.</p>
+            <p>Stiff shoulders and a sore neck after a long day at a screen. A quick posture check or a 2-Minute Reset between meetings is an easy way to loosen up.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">03</div>
             <h3>Recovering from something</h3>
-            <p>Recovering from an injury, surgery, or health event, and wanting an objective number rather than guessing whether today's movement was better than last week's.</p>
+            <p>You're coming back from an injury, surgery, or illness and want to see, week by week, whether your movement is actually improving.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">04</div>
             <h3>Checking on a family member</h3>
-            <p>Monitoring an aging parent or relative's balance and mobility. The Balance and Timed Up and Go checks are the most relevant to everyday safety.</p>
+            <p>You're keeping an eye on an older parent or relative's balance and mobility. The Balance and Timed Up and Go tests are the most useful ones for this.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">05</div>
             <h3>Coaches &amp; trainers</h3>
-            <p>Screening a whole roster for movement quality with Team Screening, and identifying who needs a second look without following up with each person individually.</p>
+            <p>You run a team and want to check everyone at once. Team Screening shows the whole roster and flags who needs a closer look.</p>
           </div>
           <div class="feature-item reveal">
             <div class="num">06</div>
             <h3>Student-athletes &amp; teams</h3>
-            <p>Tracking consistency across a season, building a check-in streak, and giving a coach a shared view without a separate spreadsheet.</p>
+            <p>You want to track your movement over a season, keep a check-in streak going, and give your coach one place to see your results.</p>
           </div>
         </div>
       </div>
@@ -610,14 +609,14 @@
         <div class="section-head reveal">
           <span class="eyebrow">What's next</span>
           <h2>Planned development.</h2>
-          <p>Kinetra is in active development. The items below reflect current work, though none have a fixed release date yet.</p>
+          <p>Here's what we're working on. None of it has a release date yet.</p>
         </div>
 
         <div class="roadmap-list reveal">
           <div class="roadmap-row">
             <div>
               <div class="roadmap-title">Account Sign-In</div>
-              <p class="roadmap-desc">Live today: sign up or sign in from the <a href="/dashboard/" class="inline-link">browser dashboard</a>. The app stays fully usable with zero account, same as now.</p>
+              <p class="roadmap-desc">Live today: sign up or sign in from the <a href="/dashboard/" class="inline-link">browser dashboard</a>. You can still use the app without an account.</p>
             </div>
             <div class="roadmap-tag tag-live">Live</div>
           </div>
@@ -638,7 +637,7 @@
           <div class="roadmap-row">
             <div>
               <div class="roadmap-title">Team Leaderboards &amp; Shared Roster</div>
-              <p class="roadmap-desc">An extension of Team Screening: a shared roster view the whole coaching staff can check, so it isn't limited to the person who ran the screen.</p>
+              <p class="roadmap-desc">A shared Team Screening roster that every coach on staff can open.</p>
             </div>
             <div class="roadmap-tag tag-planned">Planned</div>
           </div>
@@ -659,7 +658,7 @@
           <div class="roadmap-row">
             <div>
               <div class="roadmap-title">Android Release</div>
-              <p class="roadmap-desc">Kinetra is iOS-first today. An Android build is on the radar.</p>
+              <p class="roadmap-desc">Kinetra is on iPhone and the web right now. We'd like to build an Android app too.</p>
             </div>
             <div class="roadmap-tag tag-exploring">Exploring</div>
           </div>
@@ -673,12 +672,12 @@
           <div class="roadmap-row">
             <div>
               <div class="roadmap-title">Multi-Language Support</div>
-              <p class="roadmap-desc">Kinetra is English-only today. Broader language support is something we're currently exploring.</p>
+              <p class="roadmap-desc">Kinetra is only in English for now. We're looking into adding more languages.</p>
             </div>
             <div class="roadmap-tag tag-exploring">Exploring</div>
           </div>
         </div>
-        <p class="roadmap-note">Feature requests can be sent to <a href="/support" class="inline-link">kinetraapp.com/support</a>. This list is updated based on that feedback.</p>
+        <p class="roadmap-note">Have an idea? Send it through <a href="/support" class="inline-link">kinetraapp.com/support</a>. We update this list based on what people ask for.</p>
       </div>
     </section>
 
@@ -688,7 +687,7 @@
         <div class="section-head reveal">
           <span class="eyebrow">Progress</span>
           <h2>Development history.</h2>
-          <p>There are no usage figures to report yet, since Kinetra has not launched publicly. The entries below reflect what has shipped, drawn from the commit history.</p>
+          <p>Kinetra hasn't launched publicly yet, so there are no user numbers to share. Here's what has shipped so far, taken from the commit history.</p>
         </div>
         <div class="updates-list reveal">
           <div class="update-row">
@@ -696,7 +695,7 @@
             <div class="update-date">October 2026</div>
             <div>
               <div class="update-title">Kinetra Community launches</div>
-              <p class="update-desc">A dedicated <a href="/community/" class="inline-link">nonprofit-style page</a>, fiscally sponsored through Hack Club Bank, with an open path to volunteer, sponsor, or partner.</p>
+              <p class="update-desc">Kinetra Community gets <a href="/community/" class="inline-link">its own page</a>. It's fiscally sponsored through Hack Club Bank, and anyone can volunteer, sponsor, or partner.</p>
             </div>
           </div>
           <div class="update-row">
@@ -712,7 +711,7 @@
             <div class="update-date">September 2026</div>
             <div>
               <div class="update-title">Web dashboard goes live</div>
-              <p class="update-desc">Account sign-up and sign-in, plus two-way sync -- scores, streaks, and calibration pushed from the app now show up in the browser dashboard too.</p>
+              <p class="update-desc">Account sign-up and sign-in, plus two-way sync, so the scores, streaks, and calibration from the app now show up in the browser dashboard too.</p>
             </div>
           </div>
           <div class="update-row">
@@ -720,7 +719,7 @@
             <div class="update-date">September 2026</div>
             <div>
               <div class="update-title">AI Coach added</div>
-              <p class="update-desc">An optional, server-side coaching layer that reads scores and trends, never raw video, and says plainly that it isn't a diagnosis.</p>
+              <p class="update-desc">An optional coach that reads your scores and trends (never your video) and writes a short note. It makes clear that it isn't a diagnosis.</p>
             </div>
           </div>
           <div class="update-row">
@@ -736,7 +735,7 @@
             <div class="update-date">April 2026</div>
             <div>
               <div class="update-title">Kinetra starts as a one-person project</div>
-              <p class="update-desc">Initial commit. No company or funding round, just an idea about turning a phone camera into a movement score.</p>
+              <p class="update-desc">The first commit. It started as one person's idea: use a phone camera to score how someone moves.</p>
             </div>
           </div>
         </div>
@@ -749,8 +748,8 @@
         <div class="status-card reveal">
           <div>
             <span class="status-pill"><span class="dot"></span>Private beta &middot; iOS</span>
-            <h2>A one-person project, tested daily.</h2>
-            <p>Kinetra is an independent, one-person project, with no company or funding round behind it: a working pipeline that turns phone-camera video into a movement score. The source is open for anyone to read, fork, or report issues with.</p>
+            <h2>Built by one person.</h2>
+            <p>Kinetra is an independent project built by Wafi Sharif. The code is public on GitHub, so anyone can read it, fork it, or open an issue.</p>
           </div>
           <div class="status-actions">
             <a class="btn btn-primary" href="https://github.com/wafisharif/kinetra" target="_blank" rel="noopener">View the code
@@ -767,8 +766,8 @@
         <div class="status-card reveal">
           <div>
             <span class="status-pill"><span class="dot"></span>Kinetra Community</span>
-            <h2>A volunteer effort also exists alongside the app.</h2>
-            <p>Kinetra Community is a nonprofit-style effort built around the app: free movement check-ins for the public, open volunteer involvement, and funding made fully public through Hack Club Bank.</p>
+            <h2>There's a volunteer side, too.</h2>
+            <p>Kinetra Community runs free movement check-ins at places like senior centers. Anyone can volunteer, and every dollar is tracked publicly through Hack Club Bank.</p>
           </div>
           <div class="status-actions">
             <a class="btn btn-primary" href="/community/">Learn more</a>
@@ -797,8 +796,8 @@
             </svg>
             Kinetra
           </a>
-          <p class="footer-tag">Movement analysis from a phone camera. Independently built, currently in private iOS
-            beta.</p>
+          <p class="footer-tag">Movement analysis from your phone camera. Independently built. The web app is live, and the
+            iOS app is in beta.</p>
         </div>
         <div class="footer-col">
           <h5>Product</h5>

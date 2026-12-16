@@ -713,7 +713,7 @@ function startPoseLoop(canvas, getTask, period) {
     gait: {
       eyebrow: 'GAIT',
       title: 'Walking pattern analysis',
-      desc: 'Analyzes stride pattern and joint timing while walking, surfacing asymmetries that are easy to miss by eye.',
+      desc: 'Analyzes stride pattern and joint timing while walking, catching left/right differences that are easy to miss by eye.',
       points: ['Step rhythm & cadence', 'Left/right stride symmetry', 'Joint-angle consistency over distance'],
       period: 1.6,
     },
