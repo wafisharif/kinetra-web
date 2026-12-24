@@ -1644,7 +1644,7 @@ html.js-reveal .reveal.is-visible {
      GitHub move into the opened mobile menu instead of disappearing. */
   .nav-actions .icon-btn,
   .nav-actions .nav-signin,
-  .nav-actions .nav-beta {
+  .nav-actions .nav-appstore {
     display: none;
   }
 
