@@ -2030,3 +2030,191 @@ html:not(.is-signed-in) [data-auth="in"] {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Kinetra in numbers + sliding partner bar (home page)
+   ========================================================================== */
+.impact-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 1px;
+  background: var(--line-soft);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+}
+
+.impact-stat {
+  background: var(--surface-1);
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.impact-lead {
+  grid-row: span 2;
+  justify-content: flex-end;
+  padding: 36px 36px 38px;
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgba(63, 144, 224, 0.22), transparent 60%),
+    var(--surface-1);
+}
+
+.impact-num {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ink-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.impact-lead .impact-num {
+  font-size: clamp(84px, 10vw, 128px);
+}
+
+.impact-label {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  max-width: 30ch;
+}
+
+.impact-lead .impact-label {
+  font-size: 18px;
+  color: var(--ink-body);
+}
+
+.impact-link {
+  margin-top: 6px;
+  font-size: 14px;
+  align-self: flex-start;
+}
+
+.partner-marquee {
+  margin-top: 56px;
+}
+
+.pm-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.pm-all {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.pm-all:hover {
+  color: var(--ink-strong);
+}
+
+.pm-viewport {
+  display: flex;
+  overflow: hidden;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  padding-block: 26px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.pm-track {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 72px;
+  padding-right: 72px;
+  animation: pm-scroll 48s linear infinite;
+}
+
+.pm-viewport:hover .pm-track {
+  animation-play-state: paused;
+}
+
+.pm-item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  height: 44px;
+}
+
+.pm-logo {
+  display: block;
+  height: 30px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.55;
+  transition: opacity 0.25s ease;
+}
+
+.pm-logo.pm-wide { height: 28px; }
+.pm-logo.pm-square { height: 44px; }
+
+.pm-word {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--ink-strong);
+  opacity: 0.55;
+  transition: opacity 0.25s ease;
+}
+
+.pm-item:hover .pm-logo,
+.pm-item:hover .pm-word {
+  opacity: 1;
+}
+
+@keyframes pm-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-viewport {
+    -webkit-mask-image: none;
+    mask-image: none;
+    justify-content: center;
+  }
+  .pm-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-shrink: 1;
+    gap: 28px 56px;
+    padding-right: 0;
+  }
+  .pm-track[aria-hidden="true"] { display: none; }
+}
+
+@media (max-width: 860px) {
+  .impact-grid { grid-template-columns: 1fr 1fr; }
+  .impact-lead { grid-column: 1 / -1; grid-row: auto; }
+  .impact-num { font-size: 44px; }
+}
+
+@media (max-width: 520px) {
+  .impact-stat { padding: 22px 20px 24px; }
+  .impact-lead { padding: 28px 22px 30px; }
+  .impact-label { font-size: 14px; }
+  .impact-lead .impact-label { font-size: 16px; }
+  .pm-track { gap: 48px; padding-right: 48px; animation-duration: 36s; }
+  .pm-logo { height: 24px; }
+  .pm-logo.pm-wide { height: 22px; }
+  .pm-logo.pm-square { height: 36px; }
+  .pm-word { font-size: 18px; }
+  .partner-marquee { margin-top: 40px; }
+}

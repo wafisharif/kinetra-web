@@ -881,3 +881,39 @@ function startPoseLoop(canvas, getTask, period) {
     })
     .catch(() => {});
 })();
+
+/* ---------------------------------------------------------------------- */
+/* "Kinetra in numbers" — count the figures up once they scroll into view */
+/* The real numbers are already in the HTML, so without JS (or with       */
+/* reduced motion) the final values simply show as-is.                     */
+/* ---------------------------------------------------------------------- */
+(function countUpImpact() {
+  const nums = document.querySelectorAll('[data-count-to]');
+  if (!nums.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const run = (el) => {
+    const target = parseInt(el.getAttribute('data-count-to'), 10) || 0;
+    if (target === 0) return;
+    const start = performance.now();
+    const dur = 1400;
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / dur);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    el.textContent = '0';
+    requestAnimationFrame(tick);
+  };
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        run(entry.target);
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.6 });
+  nums.forEach((el) => io.observe(el));
+})();
